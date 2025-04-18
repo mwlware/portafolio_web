@@ -11,7 +11,7 @@ export const navLinks = [
   },
   {
     id: 3,
-    name: 'Mi trabajo',
+    name: 'Mi experiencia laboral',
     href: '#work',
   },
   {
@@ -19,6 +19,7 @@ export const navLinks = [
     name: 'Contactame',
     href: '#contact',
   },
+
 ];
 
 export const clientReviews = [
@@ -67,7 +68,7 @@ export const myProjects = [
 
     href: 'https://pascasio.vercel.app/',
     texture: '/textures/project/project1.mp4',
-    logo: '/assets/LogoGobernación.png',
+    logo: '/assets/logo.png',
     logoStyle: {
       backgroundColor: '#0E1F38',
       border: '0.2px solid #0E2D58',
@@ -318,29 +319,40 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
 export const workExperiences = [
   {
     id: 1,
-    name: 'Framer',
-    pos: 'Lead Web Developer',
-    duration: '2022 - Present',
-    title: "Framer serves as my go-to tool for creating interactive prototypes. I use it to bring designs to  life, allowing stakeholders to experience the user flow and interactions before development.",
-    icon: '/assets/framer.svg',
+    name: 'Gobernación de Boyacá',
+    pos: 'Web Developer - Analista de Datos',
+    duration: '2025 - Presente',
+    title:
+    'Gestiono y mantengo los sistemas de información de la Secretaría de Desarrollo Empresarial, desarrollados en WordPress. Además, realizo análisis de datos utilizando Python y Power BI para apoyar la toma de decisiones estratégicas.',
+    icon: '/assets/logo.png',
     animation: 'victory',
   },
   {
     id: 2,
-    name: 'Figma',
+    name: 'Esfera VSA ',
+    pos: 'Junior Web Developer',
+    duration: '2025',
+    title: "Realice mis procticas como Tecnologo en sofware en la empresa Esfera VSA, donde desarrollé una una pagina web para poder ofrecer los servicios de la empresa.",
+    icon: '/assets/esfera-icon.png',
+    animation: 'salute',
+  },
+  {
+    id: 3,
+    name: 'Gobernación de Boyacá',
     pos: 'Web Developer',
-    duration: '2020 - 2022',
-    title: "Figma is my collaborative design platform of choice. I utilize it to work seamlessly with team members and clients, facilitating real-time feedback and design iterations. Its cloud-based.",
-    icon: '/assets/figma.svg',
+    duration: 'Junio de 2024 - Diciembre de 2024',
+    title: "Desarrollé un sistema para la recepción de denuncias escolares en colegios públicos de Boyacá, como parte de mi labor en la Secretaría de Control Interno. Utilicé React.js, Tailwind CSS, Node.js, Express.js, Three.js y Vite, con una base de datos MySQL alojada en AWS. Además, integré elementos 3D diseñados en Blender para ofrecer una experiencia más inmersiva y amigable para los usuarios. También realicé el análisis de datos de los expedientes de la Secretaría utilizando Power BI, con el objetivo de apoyar los procesos de control y mejora institucional.",
+    icon: '/assets/logo.png',
     animation: 'clapping',
   },
   {
     id: 3,
-    name: 'Notion',
-    pos: 'Junior Web Developer',
-    duration: '2019 - 2020',
-    title: "Notion helps me keep my projects organized. I use it for project management, task tracking, and as a central hub for documentation, ensuring that everything from design notes to.",
-    icon: '/assets/notion.svg',
-    animation: 'salute',
+    name: 'Gobernación de Boyacá',
+    pos: 'auxiliar logistico -  gobernacion de boyaca',
+    duration: '2021 - 2024',
+    title: "Brindé acompañamiento a los Ingenieros de Sistemas de la Gobernación de Boyacá en la reparación de hardware y software de PCs. Además, presté servicio de carga de insumos de aseo y maquinaria, y participé activamente en tareas logísticas. Adquirí habilidades en gestión de inventarios, organización de almacenes y transporte de equipos de oficina.",
+    icon: '/assets/logo.png',
+    animation: 'clapping',
   },
+  
 ];
