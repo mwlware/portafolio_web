@@ -57,14 +57,121 @@ export const clientReviews = [
 ];
 
 export const myProjects = [
+  //Proyecto pascasio
   {
-    title: 'Podcastr - AI Podcast Platform',
-    desc: 'Podcastr is a revolutionary Software-as-a-Service platform that transforms the way podcasts are created. With advanced AI-powered features like text-to-multiple-voices functionality, it allows creators to generate diverse voiceovers from a single text input.',
+    title: 'Aplicación 3D para Denuncias Escolares',
+    desc: 'Desarrollo de una aplicación web 3D para la recepción de denuncias escolares en colegios públicos de Boyacá.',
     subdesc:
-      'Built as a unique Software-as-a-Service app with Next.js 14, Tailwind CSS, TypeScript, Framer Motion and Convex, Podcastr is designed for optimal performance and scalability.',
-    href: 'https://www.youtube.com/watch?v=zfAb95tJvZQ',
+    'Desarrollé una aplicación web en un entorno 3D para facilitar la recepción de denuncias por parte de niños en colegios públicos del departamento de Boyacá. Utilicé React.js, Tailwind CSS, Node.js, Express.js, Three.js y Vite, con una base de datos MySQL alojada en AWS. Además, integré elementos 3D diseñados en Blender para ofrecer una experiencia más inmersiva y amigable para los usuarios.',
+
+
+    href: 'https://pascasio.vercel.app/',
     texture: '/textures/project/project1.mp4',
-    logo: '/assets/project-logo1.png',
+    logo: '/assets/LogoGobernación.png',
+    logoStyle: {
+      backgroundColor: '#0E1F38',
+      border: '0.2px solid #0E2D58',
+      boxShadow: '0px 0px 60px 0px #2F67B64D',
+    },
+    spotlight: '/assets/spotlight2.png',
+    tags: [
+      {
+        id: 1,
+        name: 'React.js',
+        path: '/assets/react.svg',
+      },
+      {
+        id: 2,
+        name: 'TailwindCSS',
+        path: 'assets/tailwindcss.png',
+      },
+      {
+        id: 3,
+        name: 'JavaScript',
+        path: '/assets/js.png',
+      },
+      {
+        id: 4,
+        name: 'Framer Motion',
+        path: '/assets/framer.png',
+      },
+      {
+        id: 5,
+        name: 'Express.js',
+        path: '/assets/Express.png',
+      },
+      {
+        id: 5,
+        name: 'Node.js',
+        path: '/assets/Node.js.png',
+      },
+      {
+        id: 5,
+        name: 'Three.js',
+        path: '/assets/Three.js.png',
+      },
+      {
+        id: 5,
+        name: 'Mysql',
+        path: '/assets/MySQL.png',
+      }
+    ],
+  },
+  //Proyecto Brinks
+  {
+    title: 'Conversión de PDF a Excel',
+    desc: 'Automatización y análisis de datos desde documentos PDF utilizando Python y React.js.',
+    subdesc:
+    'Desarrollé una herramienta que automatiza la conversión de archivos PDF a Excel mediante Python. Utilicé la biblioteca PyPDF2 para extraer texto de los documentos y pandas para estructurar los datos en hojas de cálculo. Además, implementé una interfaz gráfica intuitiva con React.js para facilitar la interacción del usuario con la aplicación.',
+
+    href: 'https://brinks-tau.vercel.app/extraccion',
+    texture: '/textures/project/project2.mp4',
+    logo: '/assets/project-logo2.png',
+    logoStyle: {
+      backgroundColor: '#0E1F38',
+      border: '0.2px solid #0E2D58',
+      boxShadow: '0px 0px 60px 0px #2F67B64D',
+    },
+    spotlight: '/assets/spotlight2.png',
+    tags: [
+      {
+        id: 1,
+        name: 'React.js',
+        path: '/assets/react.svg',
+      },
+      {
+        id: 2,
+        name: 'TailwindCSS',
+        path: 'assets/tailwindcss.png',
+      },
+      {
+        id: 3,
+        name: 'JavaScript',
+        path: '/assets/js.png',
+      },
+      {
+        id: 4,
+        name: 'Framer Motion',
+        path: '/assets/framer.png',
+      },
+      {
+        id: 5,
+        name: 'Python',
+        path: '/assets/python.png',
+      }
+    ],
+  },
+  //Proyecto RIPS
+  {
+    title: 'RIPS - Sistema para Empresas IPS',
+    desc: 'Desarrollo de un sistema de gestión de consultorías médicas para IPS utilizando React.js y Express.js.',
+    subdesc:
+    'Desarrollé una herramienta para la gestión de consultorías médicas en IPS, que incluye el registro de pacientes y la generación automática de datos en formato JSON, facilitando así el proceso de facturación por parte de las IPS. La aplicación fue desarrollada utilizando React.js para la interfaz gráfica y Express.js en el backend.',
+
+
+    href: 'https://demo-rips-akiraplays-projects.vercel.app/',
+    texture: '/textures/project/project1.mp4',
+    logo: '/assets/rips.png',
     logoStyle: {
       backgroundColor: '#2A1816',
       border: '0.2px solid #36201D',
@@ -84,61 +191,36 @@ export const myProjects = [
       },
       {
         id: 3,
-        name: 'TypeScript',
-        path: '/assets/typescript.png',
+        name: 'JavaScript',
+        path: '/assets/js.png',
       },
       {
         id: 4,
         name: 'Framer Motion',
         path: '/assets/framer.png',
       },
+      {
+        id: 5,
+        name: 'Express.js',
+        path: '/assets/Express.png',
+      },
+      {
+        id: 6,
+        name: 'Node.js',
+        path: '/assets/Node.js.png',
+      }
     ],
   },
+  //Proyecto reserva hotel
   {
-    title: 'LiveDoc - Real-Time Google Docs Clone',
-    desc: 'LiveDoc is a powerful collaborative app that elevates the capabilities of real-time document editing. As an enhanced version of Google Docs, It supports millions of collaborators simultaneously, ensuring that every change is captured instantly and accurately.',
+    title: 'Reserva Hotel',
+    desc: 'Desarrollo de una plataforma de reservas hoteleras con React.js, Express.js y MySQL bajo arquitectura MVC.',
     subdesc:
-      'With LiveDoc, users can experience the future of collaboration, where multiple contributors work together in real time without any lag, by using Next.js and Liveblocks newest features.',
-    href: 'https://www.youtube.com/watch?v=y5vE8y_f_OM',
-    texture: '/textures/project/project2.mp4',
-    logo: '/assets/project-logo2.png',
-    logoStyle: {
-      backgroundColor: '#13202F',
-      border: '0.2px solid #17293E',
-      boxShadow: '0px 0px 60px 0px #2F6DB54D',
-    },
-    spotlight: '/assets/spotlight2.png',
-    tags: [
-      {
-        id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
-      },
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-      {
-        id: 3,
-        name: 'TypeScript',
-        path: '/assets/typescript.png',
-      },
-      {
-        id: 4,
-        name: 'Framer Motion',
-        path: '/assets/framer.png',
-      },
-    ],
-  },
-  {
-    title: 'CarePulse - Health Management System',
-    desc: 'An innovative healthcare platform designed to streamline essential medical processes. It simplifies patient registration, appointment scheduling, and medical record management, providing a seamless experience for both healthcare providers and patients.',
-    subdesc:
-      'With a focus on efficiency, CarePulse integrantes complex forms and SMS notifications, by using Next.js, Appwrite, Twillio and Sentry that enhance operational workflows.',
-    href: 'https://www.youtube.com/watch?v=lEflo_sc82g',
+    'Desarrollé una plataforma de reserva de hoteles utilizando React.js para el frontend, Express.js para el backend y MySQL como sistema de base de datos. La aplicación permite a los usuarios buscar hoteles, realizar reservas, gestionarlas y recibir notificaciones en tiempo real. Implementé una arquitectura MVC (Modelo-Vista-Controlador) para mantener una estructura clara y escalable en el desarrollo de la aplicación, asegurando una experiencia de usuario intuitiva y eficiente.',
+
+    href: 'https://reservashotel.vercel.app/',
     texture: '/textures/project/project3.mp4',
-    logo: '/assets/project-logo3.png',
+    logo: '/assets/hotel.png',
     logoStyle: {
       backgroundColor: '#60f5a1',
       background:
@@ -160,24 +242,40 @@ export const myProjects = [
       },
       {
         id: 3,
-        name: 'TypeScript',
-        path: '/assets/typescript.png',
+        name: 'JavaScript',
+        path: '/assets/js.png',
       },
       {
         id: 4,
         name: 'Framer Motion',
         path: '/assets/framer.png',
       },
+      {
+        id: 5,
+        name: 'Express.js',
+        path: '/assets/Express.png',
+      },
+      {
+        id: 6,
+        name: 'Node.js',
+        path: '/assets/Node.js.png',
+      },
+      {
+        id: 7,
+        name: 'MySQL',
+        path: '/assets/MySQL.png',
+      }
     ],
   },
+  //Proyecto inumarket
   {
-    title: 'Horizon - Online Banking Platform',
-    desc: 'Horizon is a comprehensive online banking platform that offers users a centralized finance management dashboard. It allows users to connect multiple bank accounts, monitor real-time transactions, and seamlessly transfer money to other users.',
+    title: 'Creación de una plataforma de comercio electrónico',
+    desc: 'Desarrollo de una plataforma de comercio electrónico usando herramientas vanilla',
     subdesc:
-      'Built with Next.js 14 Appwrite, Dwolla and Plaid, Horizon ensures a smooth and secure banking experience, tailored to meet the needs of modern consumers.',
-    href: 'https://www.youtube.com/watch?v=PuOVqP_cjkE',
+      'Creación de una plataforma de comercio elctronico, para poder conectar a los campesinos y productores agricolas del departamento de Boyacá, con el objetivo de facilitar la venta de productos y servicios a los campesinos y productores agricolas.',
+    href: 'https://inumarket.vercel.app/',
     texture: '/textures/project/project4.mp4',
-    logo: '/assets/project-logo4.png',
+    logo: '/assets/comercio.png',
     logoStyle: {
       backgroundColor: '#0E1F38',
       border: '0.2px solid #0E2D58',
@@ -187,63 +285,23 @@ export const myProjects = [
     tags: [
       {
         id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
+        name: 'Html',
+        path: '/assets/html.png',
       },
       {
         id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
+        name: 'CSS',
+        path: 'assets/css.png',
       },
       {
         id: 3,
-        name: 'TypeScript',
-        path: '/assets/typescript.png',
+        name: 'JavaScript',
+        path: '/assets/js.png',
       },
-      {
-        id: 4,
-        name: 'Framer Motion',
-        path: '/assets/framer.png',
-      },
+      
     ],
   },
-  {
-    title: 'Imaginify - AI Photo Manipulation App',
-    desc: 'Imaginify is a groundbreaking Software-as-a-Service application that empowers users to create stunning photo manipulations using AI technology. With features like AI-driven image editing, a payments system, and a credits-based model.',
-    subdesc:
-      'Built with Next.js 14, Cloudinary AI, Clerk, and Stripe, Imaginify combines cutting-edge technology with a user-centric approach. It can be turned into a side income or even a full-fledged business.',
-    href: 'https://www.youtube.com/watch?v=Ahwoks_dawU',
-    texture: '/textures/project/project5.mp4',
-    logo: '/assets/project-logo5.png',
-    logoStyle: {
-      backgroundColor: '#1C1A43',
-      border: '0.2px solid #252262',
-      boxShadow: '0px 0px 60px 0px #635BFF4D',
-    },
-    spotlight: '/assets/spotlight5.png',
-    tags: [
-      {
-        id: 1,
-        name: 'React.js',
-        path: '/assets/react.svg',
-      },
-      {
-        id: 2,
-        name: 'TailwindCSS',
-        path: 'assets/tailwindcss.png',
-      },
-      {
-        id: 3,
-        name: 'TypeScript',
-        path: '/assets/typescript.png',
-      },
-      {
-        id: 4,
-        name: 'Framer Motion',
-        path: '/assets/framer.png',
-      },
-    ],
-  },
+
 ];
 
 export const calculateSizes = (isSmall, isMobile, isTablet) => {
