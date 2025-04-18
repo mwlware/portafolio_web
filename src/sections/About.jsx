@@ -7,7 +7,7 @@ const About = () => {
   const [hasCopied, setHasCopied] = useState(false);
 
   const handleCopy = () => {
-    navigator.clipboard.writeText(' adrian@jsmastery.pro');
+    navigator.clipboard.writeText('brandonq718@gmail.com');
     setHasCopied(true);
 
     setTimeout(() => {
@@ -23,7 +23,7 @@ const About = () => {
             <img src="assets/grid1.png" alt="grid-1" className="w-full sm:h-[276px] h-fit object-contain" />
 
             <div>
-              <p className="grid-headtext">Hola soy Brandon Niño</p>
+              <p className="grid-headtext">Hola soy Brandon Niño Quiroga</p>
               <p className="grid-subtext">
               Soy programador web Junior en la Gobernación de Boyacá y analista de datos con experiencia en Power BI. Actualmente, curso el séptimo semestre de Ingeniería de Sistemas. Tengo conocimientos en desarrollo web con React.js y Node.js, así como en bases de datos SQL. Me apasiona crear soluciones innovadoras y optimizar procesos a través de la tecnología.
               </p>
@@ -38,7 +38,7 @@ const About = () => {
             <div>
               <p className="grid-headtext">Tech Stack</p>
               <p className="grid-subtext">
-                He trabajado con una variedad de tecnologías y herramientas, incluyendo React, Node.js, Express y MySQL, Power BI, GitHub, Git, JavaScript.
+                He trabajado con una variedad de tecnologías y herramientas, incluyendo React.js, Node.js, Express, MySQL, Power BI, GitHub, Git, JavaScript, Vite.
                 Estoy siempre abierto a aprender nuevas tecnologías y mejorar mis habilidades. Me apasiona resolver
                 problemas y construir cosas a través del código. La programación no es solo mi profesión, es mi pasión.
               </p>
@@ -62,9 +62,12 @@ const About = () => {
               />
             </div>
             <div>
-              <p className="grid-headtext">I’m very flexible with time zone communications & locations</p>
-              <p className="grid-subtext">I&apos;m based in Rjieka, Croatia and open to remote work worldwide.</p>
-              <Button name="Contact Me" isBeam containerClass="w-full mt-10" />
+              <p className="grid-headtext">
+              Soy muy flexible con las comunicaciones y ubicaciones según la zona horaria.</p>
+              <p className="grid-subtext">Resido en Tunja, Colombia, y estoy abierto a trabajar a distancia desde cualquier lugar.</p>
+              <a href="#contact">
+              <Button name="Contactame" isBeam containerClass="w-full mt-10" />
+              </a>
             </div>
           </div>
         </div>
@@ -74,10 +77,9 @@ const About = () => {
             <img src="assets/grid3.png" alt="grid-3" className="w-full sm:h-[266px] h-fit object-contain" />
 
             <div>
-              <p className="grid-headtext">My Passion for Coding</p>
+              <p className="grid-headtext">Mi pasión por el codigo </p>
               <p className="grid-subtext">
-                I love solving problems and building things through code. Programming isn&apos;t just my
-                profession—it&apos;s my passion. I enjoy exploring new technologies, and enhancing my skills.
+              Me encanta resolver problemas y desarrollar cosas mediante código. Programar no es solo mi profesión, es mi pasión. Disfruto explorando nuevas tecnologías y mejorando mis habilidades.
               </p>
             </div>
           </div>
@@ -92,10 +94,10 @@ const About = () => {
             />
 
             <div className="space-y-2">
-              <p className="grid-subtext text-center">Contact me</p>
+              <p className="grid-subtext text-center">Contactame</p>
               <div className="copy-container" onClick={handleCopy}>
                 <img src={hasCopied ? 'assets/tick.svg' : 'assets/copy.svg'} alt="copy" />
-                <p className="lg:text-2xl md:text-xl font-medium text-gray_gradient text-white">adrian@jsmastery.pro</p>
+                <p className="lg:text-2xl md:text-xl font-medium text-gray_gradient text-white">brandonq718@gmail.com</p>
               </div>
             </div>
           </div>
