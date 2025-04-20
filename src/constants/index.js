@@ -11,51 +11,57 @@ export const navLinks = [
   },
   {
     id: 3,
+    name: 'Mis proyectos',
+    href: '#Projects',
+  },
+
+  {
+    id: 4,
     name: 'Mi experiencia laboral',
     href: '#work',
   },
   {
-    id: 4,
+    id: 5,
     name: 'Contactame',
     href: '#contact',
   },
-
+  
 ];
 
-export const clientReviews = [
-  {
-    id: 1,
-    name: 'Emily Johnson',
-    position: 'Marketing Director at GreenLeaf',
-    img: 'assets/review1.png',
-    review:
-      'Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.',
-  },
-  {
-    id: 2,
-    name: 'Mark Rogers',
-    position: 'Founder of TechGear Shop',
-    img: 'assets/review2.png',
-    review:
-      'Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional! Fantastic work.',
-  },
-  {
-    id: 3,
-    name: 'John Dohsas',
-    position: 'Project Manager at UrbanTech ',
-    img: 'assets/review3.png',
-    review:
-      'I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.',
-  },
-  {
-    id: 4,
-    name: 'Ether Smith',
-    position: 'CEO of BrightStar Enterprises',
-    img: 'assets/review4.png',
-    review:
-      'Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend backend dev are top-notch.',
-  },
-];
+// export const clientReviews = [
+//   {
+//     id: 1,
+//     name: 'Emily Johnson',
+//     position: 'Marketing Director at GreenLeaf',
+//     img: 'assets/review1.png',
+//     review:
+//       'Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.',
+//   },
+//   {
+//     id: 2,
+//     name: 'Mark Rogers',
+//     position: 'Founder of TechGear Shop',
+//     img: 'assets/review2.png',
+//     review:
+//       'Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional! Fantastic work.',
+//   },
+//   {
+//     id: 3,
+//     name: 'John Dohsas',
+//     position: 'Project Manager at UrbanTech ',
+//     img: 'assets/review3.png',
+//     review:
+//       'I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.',
+//   },
+//   {
+//     id: 4,
+//     name: 'Ether Smith',
+//     position: 'CEO of BrightStar Enterprises',
+//     img: 'assets/review4.png',
+//     review:
+//       'Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend backend dev are top-notch.',
+//   },
+// ];
 
 export const myProjects = [
   //Proyecto pascasio
@@ -102,19 +108,24 @@ export const myProjects = [
         path: '/assets/Express.png',
       },
       {
-        id: 5,
+        id: 6,
         name: 'Node.js',
         path: '/assets/Node.js.png',
       },
       {
-        id: 5,
+        id: 7,
         name: 'Three.js',
         path: '/assets/Three.js.png',
       },
       {
-        id: 5,
+        id: 8,
         name: 'Mysql',
         path: '/assets/MySQL.png',
+      },
+      {
+        id: 9,
+        name: 'Vite',
+        path: '/assets/Vite.png',
       }
     ],
   },
@@ -171,7 +182,7 @@ export const myProjects = [
 
 
     href: 'https://demo-rips-akiraplays-projects.vercel.app/',
-    texture: '/textures/project/project1.mp4',
+    texture: '/textures/project/project3.mp4',
     logo: '/assets/rips.png',
     logoStyle: {
       backgroundColor: '#2A1816',
@@ -220,7 +231,7 @@ export const myProjects = [
     'Desarrollé una plataforma de reserva de hoteles utilizando React.js para el frontend, Express.js para el backend y MySQL como sistema de base de datos. La aplicación permite a los usuarios buscar hoteles, realizar reservas, gestionarlas y recibir notificaciones en tiempo real. Implementé una arquitectura MVC (Modelo-Vista-Controlador) para mantener una estructura clara y escalable en el desarrollo de la aplicación, asegurando una experiencia de usuario intuitiva y eficiente.',
 
     href: 'https://reservashotel.vercel.app/',
-    texture: '/textures/project/project3.mp4',
+    texture: '/textures/project/project4.mp4',
     logo: '/assets/hotel.png',
     logoStyle: {
       backgroundColor: '#60f5a1',
@@ -275,7 +286,7 @@ export const myProjects = [
     subdesc:
       'Creación de una plataforma de comercio elctronico, para poder conectar a los campesinos y productores agricolas del departamento de Boyacá, con el objetivo de facilitar la venta de productos y servicios a los campesinos y productores agricolas.',
     href: 'https://inumarket.vercel.app/',
-    texture: '/textures/project/project4.mp4',
+    texture: '/textures/project/project5.mp4',
     logo: '/assets/comercio.png',
     logoStyle: {
       backgroundColor: '#0E1F38',
