@@ -72,15 +72,15 @@ const Contact = () => {
         <img src="/assets/terminal.png" alt="terminal-bg" className="absolute inset-0 min-h-screen" />
 
         <div className="contact-container">
-          <h3 className="head-text">Let's talk</h3>
+          <h3 className="head-text">Enviame un mensaje</h3>
           <p className="text-lg text-white-600 mt-3">
-            Whether you’re looking to build a new website, improve your existing platform, or bring a unique project to
-            life, I’m here to help.
-          </p>
+  Ya sea que estés buscando desarrollar un nuevo sitio web, optimizar tu plataforma actual o dar vida a una idea innovadora, estoy listo para aportar mi experiencia y ayudarte a llevar tu proyecto al siguiente nivel.
+</p>
+
 
           <form ref={formRef} onSubmit={handleSubmit} className="mt-12 flex flex-col space-y-7">
             <label className="space-y-3">
-              <span className="field-label">Full Name</span>
+              <span className="field-label">Tu nombre completo</span>
               <input
                 type="text"
                 name="name"
@@ -88,12 +88,12 @@ const Contact = () => {
                 onChange={handleChange}
                 required
                 className="field-input"
-                placeholder="ex., John Doe"
+                placeholder="Ejemplo, Pedro Perez"
               />
             </label>
 
             <label className="space-y-3">
-              <span className="field-label">Email address</span>
+              <span className="field-label">Tu correo electronico</span>
               <input
                 type="email"
                 name="email"
@@ -101,12 +101,12 @@ const Contact = () => {
                 onChange={handleChange}
                 required
                 className="field-input"
-                placeholder="ex., johndoe@gmail.com"
+                placeholder="Ejemplo, johndoe@gmail.com"
               />
             </label>
 
             <label className="space-y-3">
-              <span className="field-label">Your message</span>
+              <span className="field-label">Tu mensaje</span>
               <textarea
                 name="message"
                 value={form.message}
@@ -114,12 +114,13 @@ const Contact = () => {
                 required
                 rows={5}
                 className="field-input"
-                placeholder="Share your thoughts or inquiries..."
+                placeholder="Comparte tus ideas o consultas...
+"
               />
             </label>
 
             <button className="field-btn" type="submit" disabled={loading}>
-              {loading ? 'Sending...' : 'Send Message'}
+              {loading ? 'Sending...' : 'Envia tu mensaje'}
 
               <img src="/assets/arrow-up.png" alt="arrow-up" className="field-btn_arrow" />
             </button>
