@@ -20,16 +20,18 @@ const Contact = () => {
     e.preventDefault();
     setLoading(true);
 
+    // Modificado para usar los nombres de las variables que aparecen en tu plantilla
     emailjs
       .send(
         import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
         {
-          from_name: form.name,
-          to_name: 'JavaScript Mastery',
-          from_email: form.email,
-          to_email: 'sujata@jsmastery.pro',
+          user_name: form.name,
+          user_email: form.email,
           message: form.message,
+          // También puedes mantener estos campos si son necesarios
+          to_name: 'Brandon Quiroga',
+          to_email: 'brandonq718@gmail.com',
         },
         import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY,
       )
@@ -38,7 +40,7 @@ const Contact = () => {
           setLoading(false);
           showAlert({
             show: true,
-            text: 'Thank you for your message 😃',
+            text: 'Gracias por tu mensaje 😃',
             type: 'success',
           });
 
@@ -74,9 +76,8 @@ const Contact = () => {
         <div className="contact-container">
           <h3 className="head-text">Enviame un mensaje</h3>
           <p className="text-lg text-white-600 mt-3">
-  Ya sea que estés buscando desarrollar un nuevo sitio web, optimizar tu plataforma actual o dar vida a una idea innovadora, estoy listo para aportar mi experiencia y ayudarte a llevar tu proyecto al siguiente nivel.
-</p>
-
+            Ya sea que estés buscando desarrollar un nuevo sitio web, optimizar tu plataforma actual o dar vida a una idea innovadora, estoy listo para aportar mi experiencia y ayudarte a llevar tu proyecto al siguiente nivel.
+          </p>
 
           <form ref={formRef} onSubmit={handleSubmit} className="mt-12 flex flex-col space-y-7">
             <label className="space-y-3">
@@ -114,13 +115,12 @@ const Contact = () => {
                 required
                 rows={5}
                 className="field-input"
-                placeholder="Comparte tus ideas o consultas...
-"
+                placeholder="Comparte tus ideas o consultas..."
               />
             </label>
 
             <button className="field-btn" type="submit" disabled={loading}>
-              {loading ? 'Sending...' : 'Envia tu mensaje'}
+              {loading ? 'Enviando...' : 'Envia tu mensaje'}
 
               <img src="/assets/arrow-up.png" alt="arrow-up" className="field-btn_arrow" />
             </button>
