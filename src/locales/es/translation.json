@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "contact": "Contacto"
+  },
+
+  "hero": {
+    "greeting": "Hola, Soy Brandon Niño Quiroga",
+    "role": "Desarrollador Web Junior",
+    "cv": "Descarga mi CV"
+  },
+
+  "about": {
+    "introTitle": "Hola soy Brandon Niño Quiroga",
+    "introDescription": "Soy programador web Junior en la Gobernación de Boyacá y analista de datos con experiencia en Power BI. Actualmente, curso el séptimo semestre de Ingeniería de Sistemas. Tengo conocimientos en desarrollo web con React.js y Node.js, así como en bases de datos SQL. Me apasiona crear soluciones innovadoras y optimizar procesos a través de la tecnología.",
+    
+    "stackTitle": "Tech Stack",
+    "stackDescription": "He trabajado con una variedad de tecnologías y herramientas, incluyendo React.js, Node.js, Express, MySQL, Power BI, GitHub, Git, JavaScript, Vite. Estoy siempre abierto a aprender nuevas tecnologías y mejorar mis habilidades. Me apasiona resolver problemas y construir cosas a través del código. La programación no es solo mi profesión, es mi pasión.",
+
+    "locationTitle": "Soy muy flexible con las comunicaciones y ubicaciones según la zona horaria.",
+    "locationDescription": "Resido en Tunja, Colombia, y estoy abierto a trabajar a distancia desde cualquier lugar.",
+    
+    "passionTitle": "Mi pasión por el código",
+    "passionDescription": "Me encanta resolver problemas y desarrollar cosas mediante código. Programar no es solo mi profesión, es mi pasión. Disfruto explorando nuevas tecnologías y mejorando mis habilidades.",
+
+    "contactMe": "Contáctame",
+    "copyEmail": "Contáctame"
+  },
+  
+  "projects": {
+    "title": "Mis proyectos",
+    "visitSite": "Visitar el sitio",
+    
+    "pascasio": {
+      "title": "Aplicación 3D para Denuncias Escolares",
+      "desc": "Desarrollo de una aplicación web 3D para la recepción de denuncias escolares en colegios públicos de Boyacá.",
+      "subdesc": "Desarrollé una aplicación web en un entorno 3D para facilitar la recepción de denuncias por parte de niños en colegios públicos del departamento de Boyacá. Utilicé React.js, Tailwind CSS, Node.js, Express.js, Three.js y Vite, con una base de datos MySQL alojada en AWS. Además, integré elementos 3D diseñados en Blender para ofrecer una experiencia más inmersiva y amigable para los usuarios."
+    },
+    
+    "brinks": {
+      "title": "Conversión de PDF a Excel",
+      "desc": "Automatización y análisis de datos desde documentos PDF utilizando Python y React.js.",
+      "subdesc": "Desarrollé una herramienta que automatiza la conversión de archivos PDF a Excel mediante Python. Utilicé la biblioteca PyPDF2 para extraer texto de los documentos y pandas para estructurar los datos en hojas de cálculo. Además, implementé una interfaz gráfica intuitiva con React.js para facilitar la interacción del usuario con la aplicación."
+    },
+    
+    "rips": {
+      "title": "RIPS - Sistema para Empresas IPS",
+      "desc": "Desarrollo de un sistema de gestión de consultorías médicas para IPS utilizando React.js y Express.js.",
+      "subdesc": "Desarrollé una herramienta para la gestión de consultorías médicas en IPS, que incluye el registro de pacientes y la generación automática de datos en formato JSON, facilitando así el proceso de facturación por parte de las IPS. La aplicación fue desarrollada utilizando React.js para la interfaz gráfica y Express.js en el backend."
+    },
+    
+    "hotel": {
+      "title": "Reserva Hotel",
+      "desc": "Desarrollo de una plataforma de reservas hoteleras con React.js, Express.js y MySQL bajo arquitectura MVC.",
+      "subdesc": "Desarrollé una plataforma de reserva de hoteles utilizando React.js para el frontend, Express.js para el backend y MySQL como sistema de base de datos. La aplicación permite a los usuarios buscar hoteles, realizar reservas, gestionarlas y recibir notificaciones en tiempo real. Implementé una arquitectura MVC (Modelo-Vista-Controlador) para mantener una estructura clara y escalable en el desarrollo de la aplicación, asegurando una experiencia de usuario intuitiva y eficiente."
+    },
+    
+    "redavantra": {
+      "title": "Landing Page Profesional para RedAvantra",
+      "desc": "Diseño y desarrollo de una landing page moderna para RedAvantra, implementada con React.js y Tailwind CSS.",
+      "subdesc": "Página de aterrizaje diseñada para RedAvantra, enfocada en presentar sus servicios tecnológicos de manera clara, atractiva y eficiente."
+    },
+    
+    "inumarket": {
+      "title": "Creación de una plataforma de comercio electrónico",
+      "desc": "Desarrollo de una plataforma de comercio electrónico usando herramientas vanilla",
+      "subdesc": "Creación de una plataforma de comercio elctronico, para poder conectar a los campesinos y productores agricolas del departamento de Boyacá, con el objetivo de facilitar la venta de productos y servicios a los campesinos y productores agricolas."
+    }
+  },
+  
+  "experience": {
+    "title": "Mi experiencia laboral",
+    "job1": {
+      "name": "Gobernación de Boyacá",
+      "position": "Web Developer - Analista de Datos",
+      "duration": "2025 - Presente",
+      "description": "Gestiono y mantengo los sistemas de información de la Secretaría de Desarrollo Empresarial, desarrollados en WordPress. Además, realizo análisis de datos utilizando Python y Power BI para apoyar la toma de decisiones estratégicas."
+    },
+    "job2": {
+      "name": "Gobernación de Boyacá",
+      "position": "Web Developer",
+      "duration": "Junio de 2024 - Diciembre de 2024",
+      "description": "Desarrollé un sistema para la recepción de denuncias escolares en colegios públicos de Boyacá, como parte de mi labor en la Secretaría de Control Interno. Utilicé React.js, Tailwind CSS, Node.js, Express.js, Three.js y Vite, con una base de datos MySQL alojada en AWS. Además, integré elementos 3D diseñados en Blender para ofrecer una experiencia más inmersiva y amigable para los usuarios. También realicé el análisis de datos de los expedientes de la Secretaría utilizando Power BI, con el objetivo de apoyar los procesos de control y mejora institucional."
+    },
+    "job3": {
+      "name": "Gobernación de Boyacá",
+      "position": "Auxiliar logístico - Gobernación de Boyacá",
+      "duration": "2021 - 2024",
+      "description": "Brindé acompañamiento a los Ingenieros de Sistemas de la Gobernación de Boyacá en la reparación de hardware y software de PCs. Además, presté servicio de carga de insumos de aseo y maquinaria, y participé activamente en tareas logísticas. Adquirí habilidades en gestión de inventarios, organización de almacenes y transporte de equipos de oficina."
+    }
+  },
+  
+  "contact": {
+    "title": "Envíame un mensaje",
+    "description": "Ya sea que estés buscando desarrollar un nuevo sitio web, optimizar tu plataforma actual o dar vida a una idea innovadora, estoy listo para aportar mi experiencia y ayudarte a llevar tu proyecto al siguiente nivel.",
+    "successMessage": "Gracias por tu mensaje 😃",
+    "errorMessage": "No pude recibir tu mensaje 😢",
+    "form": {
+      "nameLabel": "Tu nombre completo",
+      "namePlaceholder": "Ejemplo, Pedro Perez",
+      "emailLabel": "Tu correo electrónico",
+      "emailPlaceholder": "Ejemplo, johndoe@gmail.com",
+      "messageLabel": "Tu mensaje",
+      "messagePlaceholder": "Comparte tus ideas o consultas...",
+      "sending": "Enviando...",
+      "submit": "Envía tu mensaje"
+    }
+  },
+  
+  "footer": {
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad",
+    "copyright": "© Brandon Esteven Niño Quiroga."
+  }
+}

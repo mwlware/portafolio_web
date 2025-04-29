@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Me",
+    "contact": "Contact"
+  },
+  
+  "hero": {
+    "greeting": "Hi, I'm Brandon Niño Quiroga",
+    "role": "Junior Web Developer",
+    "cv": "Download my CV"
+  },
+  
+  "about": {
+    "introTitle": "Hi, I'm Brandon Niño Quiroga",
+    "introDescription": "I'm a Junior Web Developer at the Government of Boyacá and a data analyst with experience in Power BI. Currently, I'm in the 7th semester of my Systems Engineering degree. I have experience with React.js, Node.js, and SQL databases. I love creating innovative solutions and optimizing processes through technology.",
+
+    "stackTitle": "Tech Stack",
+    "stackDescription": "I've worked with various technologies and tools including React.js, Node.js, Express, MySQL, Power BI, GitHub, Git, JavaScript, and Vite. I'm always eager to learn new technologies and improve my skills. Solving problems and building things through code is not just my job, it's my passion.",
+
+    "locationTitle": "I'm very flexible with communications and working across time zones.",
+    "locationDescription": "I'm based in Tunja, Colombia, and open to working remotely from anywhere.",
+
+    "passionTitle": "My passion for code",
+    "passionDescription": "I love solving problems and building things through code. Programming is not just my profession, it's my passion. I enjoy exploring new technologies and improving my skills.",
+
+    "contactMe": "Contact Me",
+    "copyEmail": "Contact Me"
+  },
+  
+  "projects": {
+    "title": "My Projects",
+    "visitSite": "Visit Site",
+    
+    "pascasio": {
+      "title": "3D Application for School Complaints",
+      "desc": "Development of a 3D web application for receiving school complaints in public schools in Boyacá.",
+      "subdesc": "I developed a web application in a 3D environment to facilitate the reception of complaints from children in public schools in the department of Boyacá. I used React.js, Tailwind CSS, Node.js, Express.js, Three.js, and Vite, with a MySQL database hosted on AWS. Additionally, I integrated 3D elements designed in Blender to offer a more immersive and user-friendly experience."
+    },
+    
+    "brinks": {
+      "title": "PDF to Excel Conversion",
+      "desc": "Automation and data analysis from PDF documents using Python and React.js.",
+      "subdesc": "I developed a tool that automates the conversion of PDF files to Excel using Python. I used the PyPDF2 library to extract text from documents and pandas to structure the data in spreadsheets. Additionally, I implemented an intuitive graphical interface with React.js to facilitate user interaction with the application."
+    },
+    
+    "rips": {
+      "title": "RIPS - System for IPS Companies",
+      "desc": "Development of a medical consultancy management system for IPS using React.js and Express.js.",
+      "subdesc": "I developed a tool for managing medical consultancies in IPS, which includes patient registration and automatic generation of data in JSON format, thus facilitating the billing process by IPS. The application was developed using React.js for the graphical interface and Express.js in the backend."
+    },
+    
+    "hotel": {
+      "title": "Hotel Reservation",
+      "desc": "Development of a hotel booking platform with React.js, Express.js, and MySQL under MVC architecture.",
+      "subdesc": "I developed a hotel booking platform using React.js for the frontend, Express.js for the backend, and MySQL as a database system. The application allows users to search for hotels, make reservations, manage them, and receive real-time notifications. I implemented an MVC (Model-View-Controller) architecture to maintain a clear and scalable structure in the development of the application, ensuring an intuitive and efficient user experience."
+    },
+    
+    "redavantra": {
+      "title": "Professional Landing Page for RedAvantra",
+      "desc": "Design and development of a modern landing page for RedAvantra, implemented with React.js and Tailwind CSS.",
+      "subdesc": "Landing page designed for RedAvantra, focused on presenting their technological services in a clear, attractive, and efficient manner."
+    },
+    
+    "inumarket": {
+      "title": "Creation of an E-commerce Platform",
+      "desc": "Development of an e-commerce platform using vanilla tools",
+      "subdesc": "Creation of an e-commerce platform to connect farmers and agricultural producers in the department of Boyacá, with the aim of facilitating the sale of products and services to farmers and agricultural producers."
+    }
+  },
+  
+  "experience": {
+    "title": "My Work Experience",
+    "job1": {
+      "name": "Government of Boyacá",
+      "position": "Web Developer - Data Analyst",
+      "duration": "2025 - Present",
+      "description": "I manage and maintain the information systems of the Business Development Secretariat, developed in WordPress. Additionally, I perform data analysis using Python and Power BI to support strategic decision-making."
+    },
+    "job2": {
+      "name": "Government of Boyacá",
+      "position": "Web Developer",
+      "duration": "June 2024 - December 2024",
+      "description": "I developed a system for receiving school complaints in public schools in Boyacá, as part of my work in the Internal Control Secretariat. I used React.js, Tailwind CSS, Node.js, Express.js, Three.js, and Vite, with a MySQL database hosted on AWS. Additionally, I integrated 3D elements designed in Blender to offer a more immersive and user-friendly experience. I also performed data analysis of the Secretariat's files using Power BI, with the aim of supporting institutional control and improvement processes."
+    },
+    "job3": {
+      "name": "Government of Boyacá",
+      "position": "Logistics Assistant - Government of Boyacá",
+      "duration": "2021 - 2024",
+      "description": "I provided support to the Systems Engineers of the Government of Boyacá in the repair of PC hardware and software. Additionally, I provided cleaning supplies and machinery loading services, and actively participated in logistical tasks. I acquired skills in inventory management, warehouse organization, and office equipment transportation."
+    }
+  },
+  
+  "contact": {
+    "title": "Send me a message",
+    "description": "Whether you're looking to develop a new website, optimize your current platform, or bring an innovative idea to life, I'm ready to contribute my expertise and help take your project to the next level.",
+    "successMessage": "Thank you for your message 😃",
+    "errorMessage": "I didn't receive your message 😢",
+    "form": {
+      "nameLabel": "Your full name",
+      "namePlaceholder": "Example, John Doe",
+      "emailLabel": "Your email",
+      "emailPlaceholder": "Example, johndoe@gmail.com",
+      "messageLabel": "Your message",
+      "messagePlaceholder": "Share your ideas or inquiries...",
+      "sending": "Sending...",
+      "submit": "Send your message"
+    }
+  },
+  
+  "footer": {
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "copyright": "© Brandon Esteven Niño Quiroga."
+  }
+}

@@ -3,6 +3,7 @@ import { useGSAP } from '@gsap/react';
 import { Suspense, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { Center, OrbitControls } from '@react-three/drei';
+import { useTranslation } from 'react-i18next';
 
 import { myProjects } from '../constants/index.js';
 import CanvasLoader from '../components/Loading.jsx';
@@ -11,6 +12,7 @@ import DemoComputer from '../components/DemoComputer.jsx';
 const projectCount = myProjects.length;
 
 const Projects = () => {
+  const { t } = useTranslation();
   const [selectedProjectIndex, setSelectedProjectIndex] = useState(0);
 
   const handleNavigation = (direction) => {
@@ -30,8 +32,8 @@ const Projects = () => {
   const currentProject = myProjects[selectedProjectIndex];
 
   return (
-    <section id= "Projects" className="c-space my-20">
-      <p className="head-text">Mis proyectos</p>
+    <section id="Projects" className="c-space my-20">
+      <p className="head-text">{t('projects.title')}</p>
 
       <div className="grid lg:grid-cols-2 grid-cols-1 mt-12 gap-5 w-full">
         <div className="flex flex-col gap-5 relative sm:p-10 py-10 px-5 shadow-2xl shadow-black-200">
@@ -44,10 +46,10 @@ const Projects = () => {
           </div>
 
           <div className="flex flex-col gap-5 text-white-600 my-5">
-            <p className="text-white text-2xl font-semibold animatedText">{currentProject.title}</p>
+            <p className="text-white text-2xl font-semibold animatedText">{t(currentProject.titleKey)}</p>
 
-            <p className="animatedText">{currentProject.desc}</p>
-            <p className="animatedText">{currentProject.subdesc}</p>
+            <p className="animatedText">{t(currentProject.descKey)}</p>
+            <p className="animatedText">{t(currentProject.subdescKey)}</p>
           </div>
 
           <div className="flex items-center justify-between flex-wrap gap-5">
@@ -64,7 +66,7 @@ const Projects = () => {
               href={currentProject.href}
               target="_blank"
               rel="noreferrer">
-              <p>Visitar el sitio</p>
+              <p>{t('projects.visitSite')}</p>
               <img src="/assets/arrow-up.png" alt="arrow" className="w-3 h-3" />
             </a>
           </div>

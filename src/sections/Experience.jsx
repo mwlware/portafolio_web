@@ -1,18 +1,20 @@
 import { Suspense, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
+import { useTranslation } from 'react-i18next';
 
 import Developer from '../components/Developer.jsx';
 import CanvasLoader from '../components/Loading.jsx';
 import { workExperiences } from '../constants/index.js';
 
 const WorkExperience = () => {
+  const { t } = useTranslation();
   const [animationName, setAnimationName] = useState('idle');
 
   return (
     <section className="c-space my-20" id="work">
       <div className="w-full text-white-600">
-        <p className="head-text">Mi experiencia laboral</p>
+        <p className="head-text">{t('experience.title')}</p>
 
         <div className="work-container">
           <div className="work-canvas">
@@ -46,11 +48,11 @@ const WorkExperience = () => {
                   </div>
 
                   <div className="sm:p-5 px-2.5 py-5">
-                    <p className="font-bold text-white-800">{item.name}</p>
+                    <p className="font-bold text-white-800">{t(item.nameKey)}</p>
                     <p className="text-sm mb-5">
-                      {item.pos} -- <span>{item.duration}</span>
+                      {t(item.posKey)} -- <span>{t(item.durationKey)}</span>
                     </p>
-                    <p className="group-hover:text-white transition-all ease-in-out duration-500">{item.title}</p>
+                    <p className="group-hover:text-white transition-all ease-in-out duration-500">{t(item.titleKey)}</p>
                   </div>
                 </div>
               ))}

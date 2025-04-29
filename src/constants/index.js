@@ -1,31 +1,7 @@
 export const navLinks = [
-  {
-    id: 1,
-    name: 'Inicio',
-    href: '#home',
-  },
-  {
-    id: 2,
-    name: 'Acerca de mi',
-    href: '#about',
-  },
-  {
-    id: 3,
-    name: 'Mis proyectos',
-    href: '#Projects',
-  },
-
-  {
-    id: 4,
-    name: 'Mi experiencia laboral',
-    href: '#work',
-  },
-  {
-    id: 5,
-    name: 'Contactame',
-    href: '#contact',
-  },
-  
+  { id: 'home', href: '#home', nameKey: 'nav.home' },
+  { id: 'about', href: '#about', nameKey: 'nav.about' },
+  { id: 'contact', href: '#contact', nameKey: 'nav.contact' }
 ];
 
 // export const clientReviews = [
@@ -66,12 +42,9 @@ export const navLinks = [
 export const myProjects = [
   //Proyecto pascasio
   {
-    title: 'Aplicación 3D para Denuncias Escolares',
-    desc: 'Desarrollo de una aplicación web 3D para la recepción de denuncias escolares en colegios públicos de Boyacá.',
-    subdesc:
-    'Desarrollé una aplicación web en un entorno 3D para facilitar la recepción de denuncias por parte de niños en colegios públicos del departamento de Boyacá. Utilicé React.js, Tailwind CSS, Node.js, Express.js, Three.js y Vite, con una base de datos MySQL alojada en AWS. Además, integré elementos 3D diseñados en Blender para ofrecer una experiencia más inmersiva y amigable para los usuarios.',
-
-
+    titleKey: 'projects.pascasio.title',
+    descKey: 'projects.pascasio.desc',
+    subdescKey: 'projects.pascasio.subdesc',
     href: 'https://pascasio.vercel.app/',
     texture: '/textures/project/project1.mp4',
     logo: '/assets/logo.png',
@@ -131,11 +104,9 @@ export const myProjects = [
   },
   //Proyecto Brinks
   {
-    title: 'Conversión de PDF a Excel',
-    desc: 'Automatización y análisis de datos desde documentos PDF utilizando Python y React.js.',
-    subdesc:
-    'Desarrollé una herramienta que automatiza la conversión de archivos PDF a Excel mediante Python. Utilicé la biblioteca PyPDF2 para extraer texto de los documentos y pandas para estructurar los datos en hojas de cálculo. Además, implementé una interfaz gráfica intuitiva con React.js para facilitar la interacción del usuario con la aplicación.',
-
+    titleKey: 'projects.brinks.title',
+    descKey: 'projects.brinks.desc',
+    subdescKey: 'projects.brinks.subdesc',
     href: 'https://brinks-tau.vercel.app/extraccion',
     texture: '/textures/project/project2.mp4',
     logo: '/assets/project-logo2.png',
@@ -175,12 +146,9 @@ export const myProjects = [
   },
   //Proyecto RIPS
   {
-    title: 'RIPS - Sistema para Empresas IPS',
-    desc: 'Desarrollo de un sistema de gestión de consultorías médicas para IPS utilizando React.js y Express.js.',
-    subdesc:
-    'Desarrollé una herramienta para la gestión de consultorías médicas en IPS, que incluye el registro de pacientes y la generación automática de datos en formato JSON, facilitando así el proceso de facturación por parte de las IPS. La aplicación fue desarrollada utilizando React.js para la interfaz gráfica y Express.js en el backend.',
-
-
+    titleKey: 'projects.rips.title',
+    descKey: 'projects.rips.desc',
+    subdescKey: 'projects.rips.subdesc',
     href: 'https://demo-rips-akiraplays-projects.vercel.app/',
     texture: '/textures/project/project3.mp4',
     logo: '/assets/rips.png',
@@ -225,11 +193,9 @@ export const myProjects = [
   },
   //Proyecto reserva hotel
   {
-    title: 'Reserva Hotel',
-    desc: 'Desarrollo de una plataforma de reservas hoteleras con React.js, Express.js y MySQL bajo arquitectura MVC.',
-    subdesc:
-    'Desarrollé una plataforma de reserva de hoteles utilizando React.js para el frontend, Express.js para el backend y MySQL como sistema de base de datos. La aplicación permite a los usuarios buscar hoteles, realizar reservas, gestionarlas y recibir notificaciones en tiempo real. Implementé una arquitectura MVC (Modelo-Vista-Controlador) para mantener una estructura clara y escalable en el desarrollo de la aplicación, asegurando una experiencia de usuario intuitiva y eficiente.',
-
+    titleKey: 'projects.hotel.title',
+    descKey: 'projects.hotel.desc',
+    subdescKey: 'projects.hotel.subdesc',
     href: 'https://reservashotel.vercel.app/',
     texture: '/textures/project/project4.mp4',
     logo: '/assets/hotel.png',
@@ -279,12 +245,48 @@ export const myProjects = [
       }
     ],
   },
+  //proyecto RedAvantra
+  {
+    titleKey: 'projects.redavantra.title',
+    descKey: 'projects.redavantra.desc',
+    subdescKey: 'projects.redavantra.subdesc',
+    href: 'https://redavantra.vercel.app/',
+    texture: '/textures/project/project6.mp4',
+    logo: '/assets/comercio.png',
+    logoStyle: {
+      backgroundColor: '#0E1F38',
+      border: '0.2px solid #0E2D58',
+      boxShadow: '0px 0px 60px 0px #2F67B64D',
+    },
+    spotlight: '/assets/spotlight4.png',
+    tags: [
+      {
+        id: 1,
+        name: 'React.js',
+        path: '/assets/react.svg',
+      },
+      {
+        id: 2,
+        name: 'TailwindCSS',
+        path: 'assets/tailwindcss.png',
+      },
+      {
+        id: 3,
+        name: 'JavaScript',
+        path: '/assets/js.png',
+      },
+      {
+        id: 4,
+        name: 'Framer Motion',
+        path: '/assets/framer.png',
+      },
+    ],
+  },
   //Proyecto inumarket
   {
-    title: 'Creación de una plataforma de comercio electrónico',
-    desc: 'Desarrollo de una plataforma de comercio electrónico usando herramientas vanilla',
-    subdesc:
-      'Creación de una plataforma de comercio elctronico, para poder conectar a los campesinos y productores agricolas del departamento de Boyacá, con el objetivo de facilitar la venta de productos y servicios a los campesinos y productores agricolas.',
+    titleKey: 'projects.inumarket.title',
+    descKey: 'projects.inumarket.desc',
+    subdescKey: 'projects.inumarket.subdesc',
     href: 'https://inumarket.vercel.app/',
     texture: '/textures/project/project5.mp4',
     logo: '/assets/comercio.png',
@@ -310,9 +312,9 @@ export const myProjects = [
         name: 'JavaScript',
         path: '/assets/js.png',
       },
-      
     ],
   },
+
 
 ];
 
@@ -330,11 +332,10 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
 export const workExperiences = [
   {
     id: 1,
-    name: 'Gobernación de Boyacá',
-    pos: 'Web Developer - Analista de Datos',
-    duration: '2025 - Presente',
-    title:
-    'Gestiono y mantengo los sistemas de información de la Secretaría de Desarrollo Empresarial, desarrollados en WordPress. Además, realizo análisis de datos utilizando Python y Power BI para apoyar la toma de decisiones estratégicas.',
+    nameKey: 'experience.job1.name',
+    posKey: 'experience.job1.position',
+    durationKey: 'experience.job1.duration',
+    titleKey: 'experience.job1.description',
     icon: '/assets/logo.png',
     animation: 'victory',
   },
@@ -349,19 +350,19 @@ export const workExperiences = [
   // },
   {
     id: 3,
-    name: 'Gobernación de Boyacá',
-    pos: 'Web Developer',
-    duration: 'Junio de 2024 - Diciembre de 2024',
-    title: "Desarrollé un sistema para la recepción de denuncias escolares en colegios públicos de Boyacá, como parte de mi labor en la Secretaría de Control Interno. Utilicé React.js, Tailwind CSS, Node.js, Express.js, Three.js y Vite, con una base de datos MySQL alojada en AWS. Además, integré elementos 3D diseñados en Blender para ofrecer una experiencia más inmersiva y amigable para los usuarios. También realicé el análisis de datos de los expedientes de la Secretaría utilizando Power BI, con el objetivo de apoyar los procesos de control y mejora institucional.",
+    nameKey: 'experience.job2.name',
+    posKey: 'experience.job2.position',
+    durationKey: 'experience.job2.duration',
+    titleKey: 'experience.job2.description',
     icon: '/assets/logo.png',
     animation: 'clapping',
   },
   {
     id: 3,
-    name: 'Gobernación de Boyacá',
-    pos: 'auxiliar logistico -  gobernacion de boyaca',
-    duration: '2021 - 2024',
-    title: "Brindé acompañamiento a los Ingenieros de Sistemas de la Gobernación de Boyacá en la reparación de hardware y software de PCs. Además, presté servicio de carga de insumos de aseo y maquinaria, y participé activamente en tareas logísticas. Adquirí habilidades en gestión de inventarios, organización de almacenes y transporte de equipos de oficina.",
+    nameKey: 'experience.job3.name',
+    posKey: 'experience.job3.position',
+    durationKey: 'experience.job3.duration',
+    titleKey: 'experience.job3.description',
     icon: '/assets/logo.png',
     animation: 'clapping',
   },
