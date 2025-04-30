@@ -21,15 +21,10 @@ const NavItems = ({ onClick = () => {} }) => {
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const { i18n } = useTranslation();
+  const { t } = useTranslation();
 
   const toggleMenu = () => setIsOpen(!isOpen);
   const closeMenu = () => setIsOpen(false);
-
-  const toggleLanguage = () => {
-    const newLang = i18n.language === 'en' ? 'es' : 'en';
-    i18n.changeLanguage(newLang);
-  };
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/90">
@@ -50,18 +45,6 @@ const Navbar = () => {
             <nav className="sm:flex hidden">
               <NavItems />
             </nav>
-
-            <button
-              onClick={toggleLanguage}
-              className="text-neutral-400 hover:text-white focus:outline-none flex items-center gap-1"
-              aria-label="Toggle language">
-              <img 
-                src={i18n.language === 'en' ? 'assets/spain-flag.png' : 'assets/usa-flag.png'} 
-                alt={i18n.language === 'en' ? 'Spanish' : 'English'} 
-                className="w-5 h-5" 
-              />
-              <span>{i18n.language === 'en' ? 'ES' : 'EN'}</span>
-            </button>
           </div>
         </div>
       </div>
