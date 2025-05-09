@@ -2,7 +2,8 @@
   "nav": {
     "home": "Home",
     "about": "About Me",
-    "contact": "Contact"
+    "contact": "Contact",
+    "projects": "Projects"
   },
   
   "hero": {

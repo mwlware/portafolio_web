@@ -1,6 +1,7 @@
 export const navLinks = [
   { id: 'home', href: '#home', nameKey: 'nav.home' },
   { id: 'about', href: '#about', nameKey: 'nav.about' },
+  { id: 'projects', href: '#Projects', nameKey: 'nav.projects' },
   { id: 'contact', href: '#contact', nameKey: 'nav.contact' }
 ];
 
