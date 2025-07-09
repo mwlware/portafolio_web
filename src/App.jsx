@@ -13,9 +13,9 @@ const App = () => {
       <LanguageToggle />
       <Navbar />
       <Hero />
+      <WorkExperience />
       <About />
       <Projects />
-      <WorkExperience />
       <Contact />
       <Footer />
     </main>

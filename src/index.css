@@ -48,7 +48,7 @@ html, body {
   }
 
   .text-gray_gradient {
-    @apply bg-gradient-to-r from-[#BEC1CF] from-60% via-[#D5D8EA] via-60% to-[#D5D8EA] to-100% bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-yellow-300 from-60% via-yellow-200 via-60% to-yellow-100 to-100% bg-clip-text text-transparent;
   }
 
   /* button component */

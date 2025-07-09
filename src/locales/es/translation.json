@@ -3,7 +3,8 @@
     "home": "Inicio",
     "about": "Sobre mí",
     "contact": "Contacto",
-    "projects": "Proyectos"
+    "projects": "Proyectos",
+    "experiencia": "Experiencia Laboral"
   },
 
   "hero": {
@@ -14,7 +15,7 @@
 
   "about": {
     "introTitle": "Hola soy Brandon Niño Quiroga",
-    "introDescription": "Soy programador web Junior en la Gobernación de Boyacá y analista de datos con experiencia en Power BI. Actualmente, curso el séptimo semestre de Ingeniería de Sistemas. Tengo conocimientos en desarrollo web con React.js y Node.js, así como en bases de datos SQL. Me apasiona crear soluciones innovadoras y optimizar procesos a través de la tecnología.",
+    "introDescription": "Soy desarrollador Full-Stack Junior con experiencia en desarrollo web, análisis de datos y automatización de procesos digitales en el sector público. Especializado en JavaScript, React.js, Node.js, MySQL y WordPress, con sólidos conocimientos en Power BI y herramientas de automatización como n8n. He contribuido al desarrollo de plataformas interactivas, Chatbots y tableros de datos que mejoran la toma de decisiones y la eficiencia institucional. Me destaco por ser proactivo, adaptable, y orientado a la mejora continua y a la entrega de soluciones funcionales y seguras.",
     
     "stackTitle": "Tech Stack",
     "stackDescription": "He trabajado con una variedad de tecnologías y herramientas, incluyendo React.js, Node.js, Express, MySQL, Power BI, GitHub, Git, JavaScript, Vite. Estoy siempre abierto a aprender nuevas tecnologías y mejorar mis habilidades. Me apasiona resolver problemas y construir cosas a través del código. La programación no es solo mi profesión, es mi pasión.",

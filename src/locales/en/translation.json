@@ -3,7 +3,8 @@
     "home": "Home",
     "about": "About Me",
     "contact": "Contact",
-    "projects": "Projects"
+    "projects": "Projects",
+    "experiencia": "Work Experience "
   },
   
   "hero": {
@@ -14,7 +15,7 @@
   
   "about": {
     "introTitle": "Hi, I'm Brandon Niño Quiroga",
-    "introDescription": "I'm a Junior Web Developer at the Government of Boyacá and a data analyst with experience in Power BI. Currently, I'm in the 7th semester of my Systems Engineering degree. I have experience with React.js, Node.js, and SQL databases. I love creating innovative solutions and optimizing processes through technology.",
+    "introDescription": "I´m Junior Full-Stack Developer with experience in web development, data analysis, and digital process automation in the public sector. Specialized in JavaScript, React.js, Node.js, MySQL, and WordPress, with solid knowledge of Power BI and automation tools such as n8n. He contributed to the development of interactive platforms, chatbots, and data dashboards that improve decision-making and institutional efficiency. I stand out for being proactive, adaptable, and focused on continuous improvement and delivering functional and secure solutions.",
 
     "stackTitle": "Tech Stack",
     "stackDescription": "I've worked with various technologies and tools including React.js, Node.js, Express, MySQL, Power BI, GitHub, Git, JavaScript, and Vite. I'm always eager to learn new technologies and improve my skills. Solving problems and building things through code is not just my job, it's my passion.",

@@ -71,7 +71,7 @@ const Developer = ({ animationName = 'idle', ...props }) => {
       />
       <skinnedMesh
         name="EyeLeft"
-        geometry={nodes.EyeLeft.geometry}
+        geometry={nodes.EyeLeft.geometry} 
         material={materials.Wolf3D_Eye}
         skeleton={nodes.EyeLeft.skeleton}
         morphTargetDictionary={nodes.EyeLeft.morphTargetDictionary}
